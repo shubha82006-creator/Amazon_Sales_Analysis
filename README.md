@@ -16,17 +16,10 @@ Amazon_Sales_Analysis/
 │
 ├── Images/
 │   ├── category_distribution.png
-│   ├── rating_distribution.png
-│   ├── discount_distribution.png
-│   ├── actual_price_distribution.png
-│   ├── discounted_price_distribution.png
 │   ├── top_rated_products.png
 │   ├── top_reviewed_products.png
-│   ├── rating_vs_discount.png
-│   ├── correlation_heatmap.png
-│   ├── top_expensive_products.png
+|   ├── top_expensive_products.png
 │   ├── top_discount_products.png
-│   └── missing_values.png
 │
 ├── amazon_sales_analysis.py
 ├── requirements.txt
