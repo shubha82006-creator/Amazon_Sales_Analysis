@@ -26,6 +26,9 @@ os.makedirs("Images", exist_ok=True)
 # Load Dataset
 # -------------------------------
 df = pd.read_csv("Dataset/amazon.csv")
+print(df["rating"].head(10))
+print(df["rating"].dtype)
+print(df["rating"].isna().sum())
 
 print("="*60)
 print("AMAZON PRODUCT ANALYSIS")
@@ -161,30 +164,30 @@ plt.hist(
 # -------------------------------
 
 top_rated = df.sort_values(by="rating", ascending=False).head(10)
-print(top_rated)
+
+print(top_rated[["product_name","rating"]])
 plt.figure(figsize=(12,6), facecolor="#F3F3F3")
 
+top_rated = df.sort_values("rating", ascending=False).head(10)
+
+labels = top_rated["product_name"].str[:40] + "..."
+
+plt.figure(figsize=(14,8))
+
 plt.barh(
-    top_rated["product_name"],
+    labels,
     top_rated["rating"],
     color="#146EB4"
 )
 
-plt.title("Top 10 Highest Rated Products")
 plt.xlabel("Rating")
-plt.grid(axis="x", linestyle="--", alpha=0.4)
-
+plt.title("Top 10 Highest Rated Products")
 plt.tight_layout()
 plt.savefig("Images/top_rated_products.png", dpi=300)
 plt.show()
 
-plt.title("Top 10 Highest Rated Products")
-plt.xlabel("Rating")
-plt.grid(axis="x", linestyle="--", alpha=0.4)
 
-plt.tight_layout()
-plt.savefig("Images/top_rated_products.png", dpi=300)
-plt.show()
+
     
 top_reviewed = df.sort_values(by="rating_count", ascending=False).head(10)
 
