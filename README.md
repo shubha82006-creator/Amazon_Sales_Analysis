@@ -142,12 +142,6 @@ python amazon_sales_analysis.py
 
 ---
 
-## Sample Output
-
-All generated charts are stored in the **Images/** folder.
-
----
-
 ## Author
 
 **Shubhamangala C**
