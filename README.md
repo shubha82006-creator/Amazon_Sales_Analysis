@@ -64,19 +64,47 @@ Amazon_Sales_Analysis/
 ##  Visualizations
 
 -  Product Category Distribution
--  Rating Distribution
--  Discount Distribution
--  Actual Price Distribution
--  Discounted Price Distribution
 -  Top Rated Products
 -  Top Reviewed Products
--  Rating vs Discount Scatter Plot
--  Correlation Heatmap
 -  Top Expensive Products
 -  Top Discounted Products
--  Missing Values Analysis
+
 
 ---
+
+##  Output Visualizations
+
+### Product Category Distribution
+
+![Category Distribution](Images/category_distribution.png)
+
+---
+
+### Top Rated Products
+
+![Top Rated Products](Images/top_rated_products.png)
+
+---
+
+### Top Reviewed Products
+
+![Top Reviewed Products](Images/top_reviewed_products.png)
+
+---
+
+### Top Expensive Products
+
+![Top Expensive Products](Images/top_expensive_products.png)
+
+---
+
+### Top Discount Products
+
+![Top Discount Products](Images/top_discount_products.png)
+
+---
+
+
 
 ##  Technologies Used
 
